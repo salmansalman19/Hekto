@@ -23,8 +23,17 @@ ul{
     gap: 15px;
     
 }
-.header .logo a{
-   color: black;
+.search-btn{
+ background-color: var(--praimary-color);
+}
+.search-img{
+    width: 24px;
+    height: 24px;
+   
+}
+.header .logo img {
+  width: 98px;
+  height: 34px;
 }
 form{
     border: 2px solid black ;
