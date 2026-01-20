@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --praimary-color : #FB2E86;
+}
+.header{
+    display: flex;
+    justify-content: space-around;
+    padding: 15px 0;
+}
+ul{
+    list-style-type: none;
+}
+ .header a{
+    text-decoration: none;
+    color: black;
+}
+.header ul{
+    display: flex;
+    gap: 15px;
+    
+}
+.header .logo a{
+   color: black;
+}
+form{
+    border: 2px solid black ;
+    display: flex;
+}
+form button{
+    border: none;
+}
+form input{
+    border: none;
+}
